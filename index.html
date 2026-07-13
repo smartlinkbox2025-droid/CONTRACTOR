@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#cca43b" />
+    <!-- تم تعديل مسار الـ manifest ليصبح نسبياً -->
+    <link rel="manifest" href="./manifest.json" />
+    <link rel="apple-touch-icon" href="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' width='192' height='192'><rect width='512' height='512' fill='%230f172a'/><rect x='48' y='48' width='416' height='416' rx='24' fill='none' stroke='%23cca43b' stroke-width='24'/><text x='256' y='220' font-family='sans-serif' font-weight='bold' font-size='140' fill='%23cca43b' text-anchor='middle'>EA</text><text x='256' y='360' font-family='sans-serif' font-weight='bold' font-size='140' fill='%23cca43b' text-anchor='middle'>JS</text><text x='256' y='430' font-family='sans-serif' font-size='32' fill='%23cca43b' text-anchor='middle' letter-spacing='6'>CONTRACTORS</text></svg>" />
+    <title>المقاول والاستثمار العقاري الذكي</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Cairo', sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-950 text-slate-100 min-h-screen">
+    <div id="root"></div>
+    <!-- تم تعديل مسار كود تشغيل التطبيق ليصبح نسبياً -->
+    <script type="module" src="./src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          // تم تعديل مسار الـ Service Worker ليصبح نسبياً
+          navigator.serviceWorker.register('./sw.js')
+            .then(reg => console.log('Service Worker registered successfully!', reg.scope))
+            .catch(err => console.log('Service Worker registration failed:', err));
+        });
+      }
+    </script>
+  </body>
+</html>

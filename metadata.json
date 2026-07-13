@@ -1,0 +1,8 @@
+{
+  "name": "المقاول والاستثمار العقاري الذكي",
+  "description": "تطبيق PWA متكامل للمقاول والاستثمار العقاري الذكي، يتضمن إدارة المشاريع، حساب التكاليف، التدفقات النقدية، دراسات الجدوى، وتصدير التقارير وعقود المقاولات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
